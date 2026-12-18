@@ -22,6 +22,7 @@ string is written in English first, then translated.
 | --- | --- | --- |
 | The app's screens | `app/src/main/res/values/strings.xml` | `app/src/main/res/values-{fr,es,de,pl}/strings.xml` |
 | Design system components | `core/designsystem/src/main/res/values/strings.xml` (keys start `ds_`) | `core/designsystem/src/main/res/values-{fr,es,de,pl}/strings.xml` |
+| The Google Play listing (title, short and full description) | `fastlane/metadata/android/en-US/` | `fastlane/metadata/android/{fr-FR,es-ES,de-DE,pl-PL}/`, checked by `scripts/check-store-listing.mjs` |
 | A brand's own help text (`TvAdapter.powerOnHelp`) | the adapter, as `LocalizedText.english` | the adapter, in `LocalizedText.translations` |
 
 Adapters are plain JVM modules without Android resources, which is why their few sentences carry

@@ -6,6 +6,12 @@ All notable changes to Zapper are listed here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Google Play: the release workflow also builds a signed app bundle for Play, the website has a
+  [privacy policy](https://throughthewind.github.io/zapper/privacy.html), and the store listing is
+  written in all five languages.
+
 ## [1.2.0] - 2026-11-26
 
 ### Added

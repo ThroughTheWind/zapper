@@ -1,0 +1,30 @@
+Zapper convierte tu móvil Android en el mando de tu smart TV a través del wifi. Es gratuito y de código abierto (GPL-3.0), sin anuncios, sin cuenta y sin rastreo.
+
+<b>Compatible con</b>
+• Smart TV Samsung (Tizen, de 2016 en adelante)
+• Android TV y Google TV: Sony, TCL, Hisense, Philips, Chromecast con Google TV, Nvidia Shield y otros
+
+<b>Todo lo que hace el mando de plástico</b>
+• Encendido, fuente, inicio, atrás, menú, cruceta y OK, volumen, silencio, canales, teclado numérico y teclas multimedia
+• El botón de encendido también enciende la TV por la red
+• Mantén pulsado el volumen, los canales o la cruceta para repetir, a la velocidad que elijas
+• Usa los botones de volumen del móvil y no apartes la vista de la TV
+
+<b>Y lo que no puede hacer</b>
+• Escribe en la TV con el teclado del móvil. Se abre solo cuando la TV pide texto
+• Accesos directos a apps con un toque: Netflix, YouTube, Prime Video, Disney+, Apple TV, Spotify, Plex
+• Organiza el mando a tu manera: mueve, cambia el tamaño, renombra y recolorea cada tecla, añade teclas desde un catálogo y repártelas en varias páginas. Cada TV guarda su diseño, con deshacer, restablecer y exportar a un archivo
+
+<b>Hecho para ti</b>
+• Tema claro, oscuro o negro puro para pantallas OLED
+• Los colores de tu fondo de pantalla o uno de seis
+• Teclas grandes, vibración, TalkBack y texto grande
+• En español, inglés, francés, alemán y polaco
+
+<b>Privado por diseño</b>
+Zapper solo habla con tu TV, a través de tu red doméstica. Sin cuenta, sin nube, sin analíticas, sin informes de errores. Las claves de emparejamiento se cifran en tu móvil. El código es público, así que puedes comprobarlo: https://github.com/ThroughTheWind/zapper
+
+<b>Cómo empezar</b>
+Conecta el móvil al mismo wifi que la TV. Zapper encuentra la TV, o escribes su dirección. Acepta la conexión una vez en la TV (Samsung) o escribe el código que muestra (Android TV), y listo.
+
+Zapper es un proyecto independiente, sin relación ni respaldo de Samsung, Google ni ningún fabricante de TV. Las marcas solo indican con qué televisores funciona Zapper.

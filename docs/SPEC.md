@@ -223,7 +223,7 @@ TVs (manage saved TVs), Layout (edit, reset, import/export), Appearance (theme, 
 | NFR-12 | Battery | No background work when app is not in foreground. |
 | NFR-13 | Code quality | Adapter contract and core covered by unit tests; Samsung adapter tested against a recorded/mocked protocol; UI smoke tests on the fake adapter. CI runs on every PR. **[DEP: stack]** |
 | NFR-14 | Open source | Public repo (github.com/ThroughTheWind/zapper), GPL-3.0 license, CONTRIBUTING.md, adapter guide, issue templates (bug, new TV brand request). |
-| NFR-15 | Distribution | GitHub Releases (signed APK) only for MVP (decided); F-Droid compatibility (no proprietary dependencies) as a design constraint; Google Play optional later. |
+| NFR-15 | Distribution | GitHub Releases (signed APK) and Google Play (signed bundle, same signing key), decided 2026-12-18 (WI-028); F-Droid compatibility (no proprietary dependencies) as a design constraint. |
 
 ---
 
@@ -297,7 +297,7 @@ Status after the protocol research ([research/tv-remote-protocols.md](research/t
 3. ~~**Your TV's model/year**~~ — **Answered:** UE75RU7020KXXU (2019, Tizen, EU).
 4. ~~**Languages**~~ — **Decided:** English only at launch; French, Spanish, German and Polish added after 1.1.0 (WI-027).
 5. ~~**Crash reporting**~~ — **Decided:** omitted for MVP.
-6. ~~**Distribution**~~ — **Decided:** GitHub Releases for MVP; F-Droid / Play Store later.
+6. ~~**Distribution**~~ — **Decided:** GitHub Releases for MVP; Google Play from the 2026-12-18 closed beta (WI-028); F-Droid later.
 
 ---
 

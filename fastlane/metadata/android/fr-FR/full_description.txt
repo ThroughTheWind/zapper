@@ -1,0 +1,30 @@
+Zapper transforme votre téléphone Android en télécommande pour votre TV connectée, par le Wi-Fi. Gratuit et libre (GPL-3.0), sans publicité, sans compte et sans pistage.
+
+<b>Compatible avec</b>
+• Les TV connectées Samsung (Tizen, 2016 et après)
+• Android TV et Google TV : Sony, TCL, Hisense, Philips, Chromecast avec Google TV, Nvidia Shield et d'autres
+
+<b>Tout ce que fait la télécommande en plastique</b>
+• Marche/arrêt, source, accueil, retour, menu, croix directionnelle et OK, volume, muet, chaînes, pavé numérique et touches multimédia
+• Le bouton marche allume aussi la TV par le réseau
+• Maintenez le volume, les chaînes ou la croix pour répéter, à la vitesse de votre choix
+• Utilisez les boutons de volume de votre téléphone et gardez les yeux sur la TV
+
+<b>Et ce qu'elle ne sait pas faire</b>
+• Écrivez sur la TV avec le clavier du téléphone. Il s'ouvre tout seul quand la TV demande du texte
+• Raccourcis d'applis en un geste : Netflix, YouTube, Prime Video, Disney+, Apple TV, Spotify, Plex
+• Organisez la télécommande à votre façon : déplacez, redimensionnez, renommez et recolorez chaque touche, ajoutez-en depuis un catalogue et répartissez-les sur plusieurs pages. Chaque TV garde sa disposition, avec annulation, réinitialisation et export vers un fichier
+
+<b>Faite pour vous</b>
+• Thème clair, sombre ou noir pur pour les écrans OLED
+• Les couleurs de votre fond d'écran ou l'une des six proposées
+• Grandes touches, retours haptiques, TalkBack et grands textes
+• En français, anglais, espagnol, allemand et polonais
+
+<b>Respect de la vie privée</b>
+Zapper ne parle qu'à votre TV, sur votre réseau domestique. Pas de compte, pas de cloud, pas de statistiques, pas de rapports de plantage. Les clés d'appairage sont chiffrées sur votre téléphone. Le code est public, vous pouvez vérifier : https://github.com/ThroughTheWind/zapper
+
+<b>Pour commencer</b>
+Connectez le téléphone au même Wi-Fi que la TV. Zapper trouve la TV, ou vous saisissez son adresse. Acceptez la connexion une fois sur la TV (Samsung) ou tapez le code affiché (Android TV), et c'est prêt.
+
+Zapper est un projet indépendant, ni affilié ni approuvé par Samsung, Google ou un fabricant de TV. Les noms de marques indiquent seulement avec quelles TV Zapper fonctionne.

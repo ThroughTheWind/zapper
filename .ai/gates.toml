@@ -44,6 +44,13 @@ command = "node scripts/check-translations.mjs --self-test && node scripts/check
 why     = "Copy typed into Compose code stays English in every language, and a string added in English but not in French, Spanish, German or Polish shows English mid-screen; Android lint catches the second only in a build with the SDK."
 
 [[gates]]
+id      = "store-listing"
+kind    = "command"
+tier    = "fast"
+command = "node scripts/check-store-listing.mjs --self-test && node scripts/check-store-listing.mjs"
+why     = "Play Console refuses a listing field over its length limit only when it is pasted in, and a language missing from fastlane/metadata ships the English listing to that market."
+
+[[gates]]
 id      = "site-icons"
 kind    = "command"
 tier    = "fast"

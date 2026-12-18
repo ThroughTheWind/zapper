@@ -1,0 +1,30 @@
+Zapper macht dein Android-Handy über WLAN zur Fernbedienung für deinen Smart-TV. Kostenlos und quelloffen (GPL-3.0), ohne Werbung, ohne Konto und ohne Tracking.
+
+<b>Funktioniert mit</b>
+• Samsung Smart-TVs (Tizen, ab 2016)
+• Android TV und Google TV: Sony, TCL, Hisense, Philips, Chromecast mit Google TV, Nvidia Shield und weiteren
+
+<b>Alles, was die Plastikfernbedienung kann</b>
+• Ein/Aus, Quelle, Home, Zurück, Menü, Steuerkreuz und OK, Lautstärke, Stumm, Kanäle, Zifferntasten und Medientasten
+• Die Ein/Aus-Taste schaltet den TV auch über das Netzwerk ein
+• Lautstärke, Kanal oder Steuerkreuz gedrückt halten wiederholt, in der Geschwindigkeit deiner Wahl
+• Nutze die Lautstärketasten deines Handys, damit deine Augen auf dem TV bleiben
+
+<b>Und was sie nicht kann</b>
+• Tippe mit der Handytastatur auf dem TV. Sie öffnet sich von selbst, wenn der TV nach Text fragt
+• App-Verknüpfungen mit einem Tipp: Netflix, YouTube, Prime Video, Disney+, Apple TV, Spotify, Plex
+• Gestalte die Fernbedienung nach deinen Wünschen: Tasten verschieben, skalieren, umbenennen und umfärben, neue aus einem Katalog hinzufügen und auf Seiten verteilen. Jeder TV behält sein eigenes Layout, mit Rückgängig, Zurücksetzen und Export in eine Datei
+
+<b>Für dich gemacht</b>
+• Hell, dunkel oder echtes Schwarz für OLED-Displays
+• Die Farben deines Hintergrundbilds oder eine von sechs
+• Große Tasten, Vibration, TalkBack und große Schrift
+• Auf Deutsch, Englisch, Französisch, Spanisch und Polnisch
+
+<b>Privatsphäre ab Werk</b>
+Zapper spricht nur mit deinem TV, über dein Heimnetz. Kein Konto, keine Cloud, keine Analysen, keine Absturzberichte. Kopplungsschlüssel werden auf deinem Handy verschlüsselt. Der Code ist öffentlich, du kannst also nachsehen: https://github.com/ThroughTheWind/zapper
+
+<b>So geht's los</b>
+Verbinde das Handy mit demselben WLAN wie den TV. Zapper findet den TV, oder du gibst seine Adresse ein. Bestätige die Verbindung einmal am TV (Samsung) oder gib den angezeigten Code ein (Android TV), fertig.
+
+Zapper ist ein unabhängiges Projekt, nicht mit Samsung, Google oder einem TV-Hersteller verbunden oder von ihnen unterstützt. Markennamen nennen nur die TVs, mit denen Zapper funktioniert.

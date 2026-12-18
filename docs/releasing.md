@@ -8,6 +8,7 @@ Zapper ships as a signed APK on [GitHub Releases](https://github.com/ThroughTheW
 tests, builds, signs and verifies the APK, then publishes it with its release notes. The `dev`
 pre-release is separate: CI refreshes it with a debug build on every push to `main`.
 Builds of unmerged branches for testers are [previews](previews.md), a separate app with its own key.
+The same run builds the app bundle that goes to [Google Play](#google-play).
 
 ## Versions
 
@@ -102,3 +103,36 @@ git tag -a vX.Y.Z -m "Zapper X.Y.Z" && git push origin vX.Y.Z
 ```
 
 If a release went out broken, do not move or reuse its tag: fix on `main` and release `X.Y.Z+1`.
+
+## Google Play
+
+Zapper is also on Google Play, signed with **the same key** as the GitHub APK, so a phone can move
+between the two without uninstalling. The release workflow builds `zapper-X.Y.Z.aab` next to the
+APK, checks it is signed by the same certificate, and puts it in the run's artifact (*Actions →
+the release run → Artifacts*, kept 30 days). It is not attached to the GitHub Release: users
+install the APK.
+
+### One-time setup in Play Console
+
+1. **App signing key.** When Play asks how to sign the app, choose to use your own key and upload
+   the release key (`zapper-release.jks`, alias `zapper`) with Google's PEPK tool, following the
+   steps Play Console shows. Never let Google generate the key: Play installs and GitHub installs
+   would then refuse to update each other.
+2. **Upload key.** Play accepts only bundles signed with the upload key you register. CI signs
+   with the release key, so register the release key's certificate as the upload key too. Google
+   recommends a separate upload key, which can be reset if it leaks; switching to one later means
+   signing the bundle with it in CI, and is a change to this workflow, not a Play setting.
+
+3. **Listing and policy.** The store text is in
+   [`fastlane/metadata/android/`](../fastlane/metadata/android/) in all five languages
+   (`node scripts/check-store-listing.mjs` checks Play's length limits). The privacy policy URL is
+   <https://throughthewind.github.io/zapper/privacy.html>. Data safety: no data collected, no data
+   shared. Ads: none. App access: everything works without an account, but needs a compatible TV
+   on the same Wi-Fi.
+
+### Each release
+
+After the GitHub release is published, download the artifact from the run, upload
+`zapper-X.Y.Z.aab` to the track (closed testing during the beta, production after), and paste the
+release's *What's new* (500 characters at most per language). The version code is derived from the
+version, so a bundle Play already has is refused, never silently replaced.

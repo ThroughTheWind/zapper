@@ -1,0 +1,30 @@
+Zapper zmienia telefon z Androidem w pilota do smart TV przez Wi-Fi. Jest darmowy i otwartoźródłowy (GPL-3.0), bez reklam, bez konta i bez śledzenia.
+
+<b>Działa z</b>
+• Telewizorami Samsung Smart TV (Tizen, od 2016 roku)
+• Android TV i Google TV: Sony, TCL, Hisense, Philips, Chromecast z Google TV, Nvidia Shield i innymi
+
+<b>Wszystko, co potrafi plastikowy pilot</b>
+• Zasilanie, źródło, ekran główny, wstecz, menu, krzyżak i OK, głośność, wyciszenie, kanały, klawiatura numeryczna i przyciski multimediów
+• Przycisk zasilania włącza też telewizor przez sieć
+• Przytrzymaj głośność, kanał lub krzyżak, aby powtarzać, z wybraną prędkością
+• Używaj przycisków głośności telefonu i nie odrywaj wzroku od ekranu
+
+<b>I to, czego nie potrafi</b>
+• Pisz na telewizorze klawiaturą telefonu. Otwiera się sama, gdy telewizor prosi o tekst
+• Skróty do aplikacji jednym dotknięciem: Netflix, YouTube, Prime Video, Disney+, Apple TV, Spotify, Plex
+• Ułóż pilota po swojemu: przesuwaj, zmieniaj rozmiar, nazwy i kolory przycisków, dodawaj nowe z katalogu i rozkładaj je na strony. Każdy telewizor ma własny układ, z cofaniem, resetem i eksportem do pliku
+
+<b>Stworzony dla Ciebie</b>
+• Motyw jasny, ciemny lub czysta czerń dla ekranów OLED
+• Kolory z tapety albo jeden z sześciu
+• Duże przyciski, wibracje, TalkBack i duży tekst
+• Po polsku, angielsku, francusku, hiszpańsku i niemiecku
+
+<b>Prywatność w standardzie</b>
+Zapper rozmawia tylko z Twoim telewizorem, przez sieć domową. Bez konta, bez chmury, bez analityki, bez raportów o awariach. Klucze parowania są szyfrowane na telefonie. Kod jest publiczny, więc możesz to sprawdzić: https://github.com/ThroughTheWind/zapper
+
+<b>Jak zacząć</b>
+Połącz telefon z tą samą siecią Wi-Fi co telewizor. Zapper znajdzie telewizor albo wpiszesz jego adres. Zaakceptuj połączenie raz na telewizorze (Samsung) lub wpisz wyświetlony kod (Android TV) i gotowe.
+
+Zapper to niezależny projekt, niepowiązany z firmą Samsung, Google ani żadnym producentem telewizorów i nieprzez nie wspierany. Nazwy marek wskazują tylko, z jakimi telewizorami działa Zapper.

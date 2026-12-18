@@ -86,12 +86,14 @@ jobs:
           base64 --decode <<< "$KEYSTORE_BASE64" > "$keystore"
           echo "ZAPPER_KEYSTORE_FILE=$keystore" >> "$GITHUB_ENV"
 
-      - name: Build the release APK
+      # The APK is for GitHub Releases, the bundle for Google Play (docs/releasing.md). Both are
+      # signed with the release key, which is also the Play app signing key.
+      - name: Build the release APK and bundle
         env:
           ZAPPER_KEYSTORE_PASSWORD: ${{ secrets.ZAPPER_KEYSTORE_PASSWORD }}
           ZAPPER_KEY_ALIAS: ${{ secrets.ZAPPER_KEY_ALIAS }}
           ZAPPER_KEY_PASSWORD: ${{ secrets.ZAPPER_KEY_PASSWORD }}
-        run: ./gradlew :app:assembleRelease
+        run: ./gradlew :app:assembleRelease :app:bundleRelease
 
       - name: Verify the APK and write the release notes
         env:
@@ -138,6 +140,38 @@ jobs:
               "$VERSION" "$apk_sha256" "$cert_sha256" > dist/release-notes.md
           fi
           cat dist/release-notes.md >> "$GITHUB_STEP_SUMMARY"
+
+      # The bundle goes in the run's artifact for upload to Play, not on the release page: users
+      # install the APK. Check it is signed, and by the same certificate as the APK, because Play
+      # refuses a bundle whose signature does not match the app's.
+      - name: Verify the bundle
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          aab="app/build/outputs/bundle/release/app-release.aab"
+          apk="app/build/outputs/apk/release/app-release.apk"
+          if [[ ! -f "$aab" ]]; then
+            echo "::error::$aab was not produced"
+            ls -R app/build/outputs/bundle || true
+            exit 1
+          fi
+          # jarsigner exits 0 for an unsigned file, and -strict fails on every self-signed key
+          # (Android keys are self-signed), so read its verdict line instead of its exit status.
+          verdict="$(jarsigner -verify "$aab" 2>&1 || true)"
+          if ! grep -q '^jar verified\.' <<< "$verdict"; then
+            echo "::error::The release bundle is not signed"
+            echo "$verdict"
+            exit 1
+          fi
+          build_tools="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)"
+          apk_cert="$("$build_tools/apksigner" verify --print-certs "$apk" | grep -iE 'certificate SHA-?256 digest' | head -n 1 | sed -E 's/.*[Dd]igest: *//' | tr -d ':' | tr 'A-F' 'a-f')"
+          aab_cert="$(keytool -printcert -jarfile "$aab" | grep -E '^\s*SHA256:' | head -n 1 | sed -E 's/.*SHA256: *//' | tr -d ':' | tr 'A-F' 'a-f')"
+          if [[ -z "$apk_cert" || -z "$aab_cert" || "$apk_cert" != "$aab_cert" ]]; then
+            echo "::error::The bundle's signing certificate ($aab_cert) is not the APK's ($apk_cert)"
+            exit 1
+          fi
+          cp "$aab" "dist/zapper-$VERSION.aab"
+          echo "- Play bundle: \`zapper-$VERSION.aab\` in this run's artifact" >> "$GITHUB_STEP_SUMMARY"
 
       - uses: actions/upload-artifact@v7
         with:

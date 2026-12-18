@@ -1,0 +1,30 @@
+Zapper turns your Android phone into a remote for your smart TV over Wi-Fi. It is free and open source (GPL-3.0), with no ads, no account and no tracking.
+
+<b>Works with</b>
+• Samsung smart TVs (Tizen, 2016 and later)
+• Android TV and Google TV: Sony, TCL, Hisense, Philips, Chromecast with Google TV, Nvidia Shield and others
+
+<b>Everything the plastic remote does</b>
+• Power, source, home, back, menu, D-pad and OK, volume, mute, channels, number pad and media keys
+• Power turns the TV on over the network too
+• Hold volume, channel or the D-pad to repeat, at the speed you choose
+• Use your phone's own volume buttons, so your eyes stay on the TV
+
+<b>And the things it can't</b>
+• Type on the TV with your phone's keyboard. It opens by itself when the TV asks for text
+• One-tap app shortcuts: Netflix, YouTube, Prime Video, Disney+, Apple TV, Spotify, Plex
+• Arrange the remote your way: drag, resize, relabel and recolour every key, add keys from a catalog, and spread them over pages. Each TV keeps its own layout, with undo, reset and export to a file
+
+<b>Made for you</b>
+• Light, dark or true black for OLED screens
+• Follow your wallpaper's colours or pick one of six
+• Big keys, haptics, TalkBack and large text support
+• In English, French, Spanish, German and Polish
+
+<b>Private by design</b>
+Zapper talks only to your TV, over your home network. No account, no cloud, no analytics, no crash reporting. Pairing keys are encrypted on your phone. The code is public, so you can check: https://github.com/ThroughTheWind/zapper
+
+<b>How to start</b>
+Connect your phone to the same Wi-Fi as the TV. Zapper finds the TV, or you type its address. Accept the connection on the TV once (Samsung) or type the code it shows (Android TV), and you are ready.
+
+Zapper is an independent project, not affiliated with or endorsed by Samsung, Google or any TV maker. Brand names only say which TVs Zapper works with.

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Zapper</title>
+<meta name="description" content="Zapper collects no personal data. It talks only to TVs on your home network, with no account, no ads and no analytics.">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#12131c">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf8ff">
+<link rel="canonical" href="https://throughthewind.github.io/zapper/privacy.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .policy { max-width: 72ch; }
+  .policy h2 { font: 700 24px/32px var(--font-brand); margin: var(--space-3xl) 0 var(--space-sm); }
+  .policy p, .policy li { font: 400 17px/28px var(--font-brand); color: var(--on-surface-variant); }
+  .policy ul { padding-left: 1.2em; }
+  .policy a { color: var(--primary); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="top"><div class="container">
+  <a class="wordmark" href="./"><span class="mark"><svg class="ms" aria-hidden="true"><use href="icons.svg#settings_remote"/></svg></span>Zapper</a>
+</div></header>
+
+<main id="main">
+<section class="section"><div class="container policy">
+  <p class="eyebrow">Privacy policy</p>
+  <h1 class="h2">Zapper collects nothing about you.</h1>
+  <p>Last updated 18 December 2026. This policy covers the Zapper app for Android, from Google Play, GitHub Releases or a build of its <a href="https://github.com/ThroughTheWind/zapper">source code</a>.</p>
+
+  <h2>What Zapper collects</h2>
+  <p>Nothing. Zapper has no account, no ads, no analytics and no crash reporting. It contains no third-party tracking or advertising code. No personal data is sent to the developer or to anyone else.</p>
+
+  <h2>Who Zapper talks to</h2>
+  <p>Only the TVs on your local network. To find and control a TV, Zapper:</p>
+  <ul>
+    <li>looks for TVs on your Wi-Fi network, or connects to the address you type;</li>
+    <li>sends the keys you press, the text you type for the TV and the apps you open to that TV;</li>
+    <li>can send a Wake-on-LAN packet on your network to turn the TV on.</li>
+  </ul>
+  <p>This traffic stays on your home network. Zapper does not contact any server on the internet. If you tap the link to the source code in Settings, your browser opens the project's GitHub page; that is the browser's visit, under GitHub's own privacy policy.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Zapper keeps these on your phone only, so that it can reconnect and remember your choices:</p>
+  <ul>
+    <li>the TVs you added: their name, model, network address and hardware (MAC) address;</li>
+    <li>the pairing keys your TVs gave Zapper, encrypted with a key held in your phone's Android Keystore;</li>
+    <li>your remote layouts and settings.</li>
+  </ul>
+  <p>Zapper turns off Android's cloud backup, so this data is not copied to Google Drive. Uninstalling Zapper or clearing its storage deletes it. A layout you export is written to a file and goes only where you choose to share it.</p>
+
+  <h2>Permissions</h2>
+  <p>Zapper asks only for network access (to reach your TV), Wi-Fi state and multicast (to find TVs on your Wi-Fi) and vibration (for haptic feedback). It does not ask for your location, contacts, camera, microphone or files.</p>
+
+  <h2>Children</h2>
+  <p>Zapper is not directed at children and collects no data from anyone, children included.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version is published on this page and in the app's <a href="https://github.com/ThroughTheWind/zapper/commits/main/site/privacy.html">source history</a>. For questions, open an issue on <a href="https://github.com/ThroughTheWind/zapper/issues">GitHub</a>.</p>
+</div></section>
+</main>
+
+<footer class="footer"><div class="container">
+  <p class="small legal">Zapper is an independent project, not affiliated with or endorsed by Samsung, LG, Google, Roku or any TV maker. Brand names are used only to say which TVs Zapper works with.</p>
+</div></footer>
+</body>
+</html>
